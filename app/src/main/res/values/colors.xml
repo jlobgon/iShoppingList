@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🎨 Paleta neutra con degradado más visible -->
+    <color name="colorStart">#FFFFFF</color> <!-- Blanco -->
+    <color name="colorCenter">#E0E0E0</color> <!-- Gris medio claro -->
+    <color name="colorEnd">#B0B0B0</color> <!-- Gris más oscuro -->
+
+    <!-- Botones con degradado gris elegante -->
+    <color name="btnStart">#DADADA</color>
+    <color name="btnEnd">#707070</color>
+
+    <!-- Texto -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
